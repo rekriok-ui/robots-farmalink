@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://my-site-81pxiqfw-rekriok.wix-vibe.com/sitemap.xml
